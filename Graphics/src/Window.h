@@ -14,6 +14,7 @@ public:
     void SwapBuffers();
     bool IsKeyDown(int key);
     void GetCursorPosition(double& x, double& y);
+    void GetFramebufferSize(int& width, int& height);
 
 private:
     GLFWwindow* window = nullptr;

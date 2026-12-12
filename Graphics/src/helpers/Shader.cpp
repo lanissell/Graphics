@@ -51,3 +51,9 @@ void Shader::BindUniformBlock(const char* name, GLuint binding)
 {
     glUniformBlockBinding(program, glGetUniformBlockIndex(program, name), binding);
 }
+
+void Shader::SetInt(const char* name, GLint value)
+{
+    glUseProgram(program);
+    glUniform1i(glGetUniformLocation(program, name), value);
+}

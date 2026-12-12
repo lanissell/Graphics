@@ -37,6 +37,9 @@
     <ClCompile Include="src\helpers\Mesh.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\helpers\ShadowMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="src\Window.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -54,11 +57,20 @@
     <ClInclude Include="src\helpers\Mesh.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="src\helpers\ShadowMap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
     <ClInclude Include="src\Window.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <None Include="resources\shaders\depth.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="resources\shaders\depth.vert">
+      <Filter>Shaders</Filter>
+    </None>
     <None Include="resources\shaders\textured.frag">
       <Filter>Shaders</Filter>
     </None>

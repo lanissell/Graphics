@@ -60,3 +60,8 @@ void Window::GetCursorPosition(double& x, double& y)
 {
     glfwGetCursorPos(window, &x, &y);
 }
+
+void Window::GetFramebufferSize(int& width, int& height)
+{
+    glfwGetFramebufferSize(window, &width, &height);
+}

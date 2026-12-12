@@ -7,9 +7,11 @@ layout (location = 2) in vec2 uv;
 layout (std140) uniform Frame
 {
     mat4 viewProjection;
+    mat4 lightSpace;
     vec4 cameraPosition;
     vec4 lightDirection;
     vec4 lightColor;
+    vec4 shadowSettings;
 };
 
 layout (std140) uniform Object
@@ -22,6 +24,7 @@ layout (std140) uniform Object
 out vec3 worldPosition;
 out vec3 worldNormal;
 out vec2 texCoord;
+out vec4 lightSpacePosition;
 
 void main()
 {
@@ -30,4 +33,5 @@ void main()
     worldPosition = world.xyz;
     worldNormal = mat3(normalMatrix) * normal;
     texCoord = uv;
+    lightSpacePosition = lightSpace * world;
 }
