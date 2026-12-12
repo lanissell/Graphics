@@ -12,6 +12,8 @@ public:
     bool ShouldClose();
     void PollEvents();
     void SwapBuffers();
+    bool IsKeyDown(int key);
+    void GetCursorPosition(double& x, double& y);
 
 private:
     GLFWwindow* window = nullptr;

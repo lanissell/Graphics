@@ -33,6 +33,7 @@ void Window::Init(int width, int height, const char* title)
     glViewport(0, 0, framebufferWidth, framebufferHeight);
 
     glfwSetKeyCallback(window, key_callback);
+    glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 }
 
 bool Window::ShouldClose()
@@ -48,4 +49,14 @@ void Window::PollEvents()
 void Window::SwapBuffers()
 {
     glfwSwapBuffers(window);
+}
+
+bool Window::IsKeyDown(int key)
+{
+    return glfwGetKey(window, key) == GLFW_PRESS;
+}
+
+void Window::GetCursorPosition(double& x, double& y)
+{
+    glfwGetCursorPos(window, &x, &y);
 }

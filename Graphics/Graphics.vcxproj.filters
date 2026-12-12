@@ -31,6 +31,12 @@
     <ClCompile Include="src\helpers\Texture.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\helpers\Mesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="src\Window.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -40,6 +46,12 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="src\helpers\Texture.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\helpers\Mesh.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="src\Window.h">
@@ -52,6 +64,9 @@
     </None>
     <None Include="resources\shaders\textured.vert">
       <Filter>Shaders</Filter>
+    </None>
+    <None Include="resources\textures\ground.png">
+      <Filter>Resource Files</Filter>
     </None>
     <None Include="resources\textures\container.jpg">
       <Filter>Resource Files</Filter>
